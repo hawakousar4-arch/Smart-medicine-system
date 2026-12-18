@@ -1,1 +1,1 @@
-# Smart-medicine-system
+# Smart-medicine-android
